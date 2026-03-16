@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disease Prediction Results</title>
+</head>
+<body>
+    <h1>Possible Diseases Based on Symptoms</h1>
+    <ul>
+        {% for disease in diseases %}
+        <li>{{ disease }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Other possible symptoms:</h2>
+    <ul>
+        {% for feature in features %}
+        <li>{{ feature }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
